@@ -239,9 +239,9 @@ export default function Home() {
                 </div>
                 <div className="edu-meta">
                   <span className="edu-period">2020 – 2025</span>
-                  <span className="edu-ipk">IPK 3.07 / 4.00</span>
                 </div>
               </div>
+              <div className="courses-label"> Judul Skripsi : <span>Optimization of Web Access Speed Improvement Through Load Size Reduction on the Client</span></div>
               <div className="courses">
                 <p className="courses-label">Mata Kuliah Relevan:</p>
                 <div className="courses-list">
