@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
-
 export default function Home() {
   const [activeSection, setActiveSection] = useState("home");
   const [menuOpen, setMenuOpen] = useState(false);
@@ -161,15 +160,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="portofolio-project">
+      <section id="portofolio-project" className="mb-16">
         <div className="container">
           {/* Portfolio Links */}
           <div className="portfolio-links">
             <h3 className="flex justify-center">
-              <span className=""> Data Portfolio</span>
+              <span className="">Portfolio Data Analyst & Data Scientist</span>
             </h3>
             <div className="pf-links">
-              <a href="https://docs.google.com/spreadsheets/u/0/d/19CZHNS1daB-KSgKhJ072UUG9yirTOsAcUlzkJ0HE0o/htmlview#gid=0" target="_blank" rel="noopener noreferrer" className="pf-link">
+              <a href="https://docs.google.com/spreadsheets/d/19CZHNS1daB-KSgK-hJ072UUG9yirTOsAcUlzkJ0HE0o/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer" className="pf-link">
                 📊 Data Analyst Portfolio
               </a>
               <a href="https://docs.google.com/spreadsheets/d/1ugL7aW_zgLCKNAqkcgLUn58mUPqEsuujgErIHt9mG2g/edit?gid=550799404#gid=550799404" target="_blank" rel="noopener noreferrer" className="pf-link">
@@ -271,6 +270,44 @@ export default function Home() {
                 <p className="timeline-desc">Bertanggung jawab dalam mendukung administrasi akademik meliputi persiapan dan pendistribusian dokumen ujian, pengelolaan berita acara, penanganan ijazah dan SKPI, serta pengawasan ujian.</p>
               </div>
             </div>
+            <div className="timeline-item">
+              <div className="timeline-dot work"></div>
+              <div className="timeline-card">
+                <span className="timeline-type">Asisten Praktikum</span>
+                <h3>Universitas Pertamina</h3>
+                <p className="timeline-role">Asisten Praktikum – Ilmu Komputer</p>
+                <p className="timeline-period">2021 – 2024</p>
+                <p className="timeline-desc">Membimbing mahasiswa dalam kegiatan praktikum untuk 3 mata kuliah:</p>
+                <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", marginTop: "0.6rem" }}>
+                  {[
+                    { icon: "⚙️", name: "Algoritma & Struktur Data", tech: "C++", period: "2021 – 2022" },
+                    { icon: "☕", name: "Pemrograman Berorientasi Object", tech: "Java", period: "2022 – 2023" },
+                    { icon: "🌐", name: "Pengembangan Web", tech: "Laravel", period: "2023 – 2024" },
+                  ].map((mk) => (
+                    <div key={mk.name} style={{
+                      display: "flex", alignItems: "center", justifyContent: "space-between",
+                      background: "var(--surface2)", borderRadius: 8, padding: "0.5rem 0.75rem",
+                      flexWrap: "wrap", gap: "0.4rem",
+                    }}>
+                      <span style={{ fontSize: "0.83rem", display: "flex", alignItems: "center", gap: "0.4rem" }}>
+                        <span>{mk.icon}</span>
+                        <span style={{ color: "var(--text)" }}>{mk.name}</span>
+                      </span>
+                      <div style={{ display: "flex", gap: "0.4rem", alignItems: "center" }}>
+                        <span style={{
+                          fontSize: "0.72rem", fontWeight: 600,
+                          background: "rgba(59,130,246,0.15)", color: "var(--blue)",
+                          border: "1px solid rgba(59,130,246,0.25)",
+                          padding: "0.1rem 0.5rem", borderRadius: 5,
+                        }}>{mk.tech}</span>
+                        <span style={{ fontSize: "0.72rem", color: "var(--text-muted)" }}>{mk.period}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+
             <div className="timeline-item">
               <div className="timeline-dot org"></div>
               <div className="timeline-card">
