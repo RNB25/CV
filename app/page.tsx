@@ -168,10 +168,10 @@ export default function Home() {
               <span className="">Portfolio Data Analyst & Data Scientist</span>
             </h3>
             <div className="pf-links">
-              <a href="https://docs.google.com/spreadsheets/d/19CZHNS1daB-KSgK-hJ072UUG9yirTOsAcUlzkJ0HE0o/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer" className="pf-link">
+              <a href="/project/data-analyst" className="pf-link">
                 📊 Data Analyst Portfolio
               </a>
-              <a href="https://docs.google.com/spreadsheets/d/1ugL7aW_zgLCKNAqkcgLUn58mUPqEsuujgErIHt9mG2g/edit?gid=550799404#gid=550799404" target="_blank" rel="noopener noreferrer" className="pf-link">
+              <a href="/project/data-scientist" className="pf-link">
                 🔬 Data Scientist Portfolio
               </a>
             </div>
