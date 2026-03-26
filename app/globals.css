@@ -365,3 +365,6 @@ body {
 }
 
 .mb-16 { margin-bottom: 16px; }
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
